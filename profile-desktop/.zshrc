@@ -139,7 +139,7 @@ bmcupdate () {
         && $HOME/.local/bin/rikor-yocto-docker/env/bin/python $HOME/.local/bin/rikor-yocto-docker/countdown.py 5
 }
 
-export VISUAL=nvim
+export VISUAL=vim
 export EDITOR="$VISUAL"
 
 # source $HOME/.secret
